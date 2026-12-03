@@ -1,6 +1,6 @@
 # Academic Computational Physics & AI4Science Solver Leaderboard
 
-> **Automated Status**: All 20/20 Benchmarks Verified (100% PASS) | **Last Pulse**: `2026-12-02 19:18 UTC`  
+> **Automated Status**: All 20/20 Benchmarks Verified (100% PASS) | **Last Pulse**: `2026-12-03 22:56 UTC`  
 > **Project Engine**: [From-FDM-to-FNO](https://github.com/shaoyitong2022-dot/From-FDM-to-FNO) | **Maintainer**: Yitong (SYSU Physics)
 
 This leaderboard provides a transparent, empirical performance comparison across **Classical Finite Difference (FDM)**, **Physics-Informed Neural Networks (PINN)**, and **Fourier Neural Operators (FNO)** under identical physical initial-boundary value conditions.
@@ -48,31 +48,31 @@ This leaderboard provides a transparent, empirical performance comparison across
 
 ## 3. Daily AI4Science & SciML Research Radar (arXiv Pulse)
 
-Automated surveillance of newly published preprints covering Neural Operators, PINN improvements, and high-performance PDE solvers as of **2026-12-02 19:18 UTC**:
+Automated surveillance of newly published preprints covering Neural Operators, PINN improvements, and high-performance PDE solvers as of **2026-12-03 22:56 UTC**:
 
-### 1. [Singular layer PINN methods for steep reaction-diffusion equations in convex polygonal domains](http://arxiv.org/abs/2612.02242v1)
+### 1. [Physics-informed neural-network control of nuclear-isomer population transfer in $^{229}\mathrm{Th}^{3+}$](http://arxiv.org/abs/2612.03393v1)
+- **Authors**: Yao Du, Jian-Jian Cheng (2026-12-02)
+- **Abstract Takeaway**: In conventional invariant-based shortcuts to adiabaticity, control fields are constructed from coherent dynamics, and the effects of spontaneous emission are evaluated subsequently. For population tra...
+
+### 2. [Physics-Guided Moment Estimation Adaptive Weighting Learning for Heterogeneous Field Reconstruction](http://arxiv.org/abs/2612.03349v1)
+- **Authors**: Aina Wang, Guanjie You, Tongbo Li et al. (2026-12-02)
+- **Abstract Takeaway**: Systems of partial differential equations with industrial processes involving multiple coupled variables in heterogeneous media. However, prevalent physics-informed neural networks (PINNs) often under...
+
+### 3. [What Parameter and Boundary-Operator Revisions Cost a Physics-Informed Surrogate: Break-Even Reuse in Composite Cure-Cycle Optimization](http://arxiv.org/abs/2612.03173v1)
+- **Authors**: Joshua Gibson, Andrew Couch, Cheng Chen (2026-12-02)
+- **Abstract Takeaway**: Physics-informed neural network (PINN) and physics-informed neural operator (PINO) surrogates have been developed for cure-cycle optimization of thick carbon-epoxy aerospace laminates, where each cand...
+
+### 4. [Iterative Physics-Informed Corrections for PDE Solving](http://arxiv.org/abs/2612.03113v1)
+- **Authors**: Jin Wu, Xinquan Huang, Paris Perdikaris (2026-12-02)
+- **Abstract Takeaway**: Conventional single-stage physics-informed neural solvers approximate solutions to partial differential equations (PDEs) by directly optimizing a neural representation of the solution field. For chall...
+
+### 5. [BLIP: Bernstein-Lifted Iterative p-ROA Verification for Stochastic Neural Control Systems with Nonsmooth Controllers](http://arxiv.org/abs/2612.03024v1)
+- **Authors**: XueZhou Tang, Yufeng Li (2026-12-02)
+- **Abstract Takeaway**: Certifying probabilistic regions of attraction (p-ROAs) for stochastic neural control systems with nonsmooth neural controllers is challenging. Physics-informed neural network (PINN) methods can yield...
+
+### 6. [Singular layer PINN methods for steep reaction-diffusion equations in convex polygonal domains](http://arxiv.org/abs/2612.02242v1)
 - **Authors**: Gung-Min Gie, Youngjoon Hong, Chang-Yeol Jung (2026-12-01)
 - **Abstract Takeaway**: We propose a singular layer Physics-Informed Neural Network (sl-PINN) framework for solving singularly perturbed reaction-diffusion equations on convex polygonal domains. Such problems are characteriz...
-
-### 2. [Ultra-weak separable physics-informed neural networks](http://arxiv.org/abs/2612.02184v1)
-- **Authors**: Bruno Jacob, Carlos Antonio Ribeiro Duarte (2026-12-01)
-- **Abstract Takeaway**: Separable physics-informed neural networks (SPINNs) represent a PDE solution as a low-rank sum of products of one-dimensional networks. Standard SPINNs minimize pointwise residuals, differentiating ea...
-
-### 3. [A Unified Comparison of Full-Order CFD, Reduced Order Models, and Physics-Informed Neural Networks for Cylinder-Wake Dynamics](http://arxiv.org/abs/2612.01432v1)
-- **Authors**: Hassaan Idrees, Mazhar Shehzad, Nemo Malhomme et al. (2026-12-01)
-- **Abstract Takeaway**: Predicting vortex shedding from bluff bodies across different operating conditions remains computationally expensive. Reduced Order Models (ROMs) and Physics-Informed Neural Networks (PINNs) offer fas...
-
-### 4. [A Learnable Interpolant Flow Sampling Method for Physics-Informed Neural Networks](http://arxiv.org/abs/2612.00900v1)
-- **Authors**: Congying Chang, Shilun Wei, Kejun Tang et al. (2026-12-01)
-- **Abstract Takeaway**: The accuracy of physics-informed neural networks (PINNs) is sensitive to sampling measures of collocation points, especially for high-dimensional problems and solutions with complex local structures. ...
-
-### 5. [Spectral Physics-Informed Neural Networks for Excited Quasinormal Modes of Black Holes](http://arxiv.org/abs/2612.00845v1)
-- **Authors**: Brandon Cerón Vega, Alfredo López-Ortega (2026-12-01)
-- **Abstract Takeaway**: We investigate the application of the spectral physics-informed neural networks to the computation of black hole quasinormal frequencies (QNFs) with emphasis on the excited modes. Traditional physics-...
-
-### 6. [VistaCast: Global Subseasonal-to-Seasonal Weather Forecasting with One-Step Generative Ensemble](http://arxiv.org/abs/2611.41660v1)
-- **Authors**: Zhewen Hou, Chuang Wang (2026-11-30)
-- **Abstract Takeaway**: Accurate subseasonal-to-seasonal (S2S) forecasting is critical for resource planning and disaster preparedness in a changing climate. However, it remains challenging due to the chaotic nature of the a...
 
 ---
 
