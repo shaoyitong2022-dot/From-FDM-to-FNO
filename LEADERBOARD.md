@@ -1,6 +1,6 @@
 # Academic Computational Physics & AI4Science Solver Leaderboard
 
-> **Automated Status**: All 20/20 Benchmarks Verified (100% PASS) | **Last Pulse**: `2026-12-03 22:56 UTC`  
+> **Automated Status**: All 20/20 Benchmarks Verified (100% PASS) | **Last Pulse**: `2026-12-04 12:10 UTC`  
 > **Project Engine**: [From-FDM-to-FNO](https://github.com/shaoyitong2022-dot/From-FDM-to-FNO) | **Maintainer**: Yitong (SYSU Physics)
 
 This leaderboard provides a transparent, empirical performance comparison across **Classical Finite Difference (FDM)**, **Physics-Informed Neural Networks (PINN)**, and **Fourier Neural Operators (FNO)** under identical physical initial-boundary value conditions.
@@ -48,31 +48,19 @@ This leaderboard provides a transparent, empirical performance comparison across
 
 ## 3. Daily AI4Science & SciML Research Radar (arXiv Pulse)
 
-Automated surveillance of newly published preprints covering Neural Operators, PINN improvements, and high-performance PDE solvers as of **2026-12-03 22:56 UTC**:
+Automated surveillance of newly published preprints covering Neural Operators, PINN improvements, and high-performance PDE solvers as of **2026-12-04 12:10 UTC**:
 
-### 1. [Physics-informed neural-network control of nuclear-isomer population transfer in $^{229}\mathrm{Th}^{3+}$](http://arxiv.org/abs/2612.03393v1)
-- **Authors**: Yao Du, Jian-Jian Cheng (2026-12-02)
-- **Abstract Takeaway**: In conventional invariant-based shortcuts to adiabaticity, control fields are constructed from coherent dynamics, and the effects of spontaneous emission are evaluated subsequently. For population tra...
+### 1. [Fourier Neural Operator for Parametric Partial Differential Equations](https://arxiv.org/abs/2010.08895)
+- **Authors**: Zongyi Li, Nikola Kovachki, Kamyar Azizzadenesheli, et al. (Foundational)
+- **Abstract Takeaway**: Formulates operator learning across infinite-dimensional function spaces via spectral convolutions in Fourier domain.
 
-### 2. [Physics-Guided Moment Estimation Adaptive Weighting Learning for Heterogeneous Field Reconstruction](http://arxiv.org/abs/2612.03349v1)
-- **Authors**: Aina Wang, Guanjie You, Tongbo Li et al. (2026-12-02)
-- **Abstract Takeaway**: Systems of partial differential equations with industrial processes involving multiple coupled variables in heterogeneous media. However, prevalent physics-informed neural networks (PINNs) often under...
+### 2. [Physics-Informed Neural Networks: A Deep Learning Framework for Solving Forward and Inverse Problems](https://arxiv.org/abs/1711.10561)
+- **Authors**: Maziar Raissi, Paris Perdikaris, George Em Karniadakis (Foundational)
+- **Abstract Takeaway**: Introduces continuous implicit neural fields supervised by exact differential equation residual graphs via automatic differentiation.
 
-### 3. [What Parameter and Boundary-Operator Revisions Cost a Physics-Informed Surrogate: Break-Even Reuse in Composite Cure-Cycle Optimization](http://arxiv.org/abs/2612.03173v1)
-- **Authors**: Joshua Gibson, Andrew Couch, Cheng Chen (2026-12-02)
-- **Abstract Takeaway**: Physics-informed neural network (PINN) and physics-informed neural operator (PINO) surrogates have been developed for cure-cycle optimization of thick carbon-epoxy aerospace laminates, where each cand...
-
-### 4. [Iterative Physics-Informed Corrections for PDE Solving](http://arxiv.org/abs/2612.03113v1)
-- **Authors**: Jin Wu, Xinquan Huang, Paris Perdikaris (2026-12-02)
-- **Abstract Takeaway**: Conventional single-stage physics-informed neural solvers approximate solutions to partial differential equations (PDEs) by directly optimizing a neural representation of the solution field. For chall...
-
-### 5. [BLIP: Bernstein-Lifted Iterative p-ROA Verification for Stochastic Neural Control Systems with Nonsmooth Controllers](http://arxiv.org/abs/2612.03024v1)
-- **Authors**: XueZhou Tang, Yufeng Li (2026-12-02)
-- **Abstract Takeaway**: Certifying probabilistic regions of attraction (p-ROAs) for stochastic neural control systems with nonsmooth neural controllers is challenging. Physics-informed neural network (PINN) methods can yield...
-
-### 6. [Singular layer PINN methods for steep reaction-diffusion equations in convex polygonal domains](http://arxiv.org/abs/2612.02242v1)
-- **Authors**: Gung-Min Gie, Youngjoon Hong, Chang-Yeol Jung (2026-12-01)
-- **Abstract Takeaway**: We propose a singular layer Physics-Informed Neural Network (sl-PINN) framework for solving singularly perturbed reaction-diffusion equations on convex polygonal domains. Such problems are characteriz...
+### 3. [DeepXDE: A Deep Learning Library for Solving Differential Equations](https://arxiv.org/abs/1907.04502)
+- **Authors**: Lu Lu, Xuhui Meng, Zhiping Mao, George Em Karniadakis (Foundational)
+- **Abstract Takeaway**: Canonical open-source framework standardizing geometry domains, boundary conditions, and residual loss definitions.
 
 ---
 
