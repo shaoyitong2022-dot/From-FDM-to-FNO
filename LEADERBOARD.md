@@ -1,6 +1,6 @@
 # Academic Computational Physics & AI4Science Solver Leaderboard
 
-> **Automated Status**: All 20/20 Benchmarks Verified (100% PASS) | **Last Pulse**: `2026-12-10 12:11 UTC`  
+> **Automated Status**: All 20/20 Benchmarks Verified (100% PASS) | **Last Pulse**: `2026-12-11 12:55 UTC`  
 > **Project Engine**: [From-FDM-to-FNO](https://github.com/shaoyitong2022-dot/From-FDM-to-FNO) | **Maintainer**: Yitong (SYSU Physics)
 
 This leaderboard provides a transparent, empirical performance comparison across **Classical Finite Difference (FDM)**, **Physics-Informed Neural Networks (PINN)**, and **Fourier Neural Operators (FNO)** under identical physical initial-boundary value conditions.
@@ -48,19 +48,31 @@ This leaderboard provides a transparent, empirical performance comparison across
 
 ## 3. Daily AI4Science & SciML Research Radar (arXiv Pulse)
 
-Automated surveillance of newly published preprints covering Neural Operators, PINN improvements, and high-performance PDE solvers as of **2026-12-10 12:11 UTC**:
+Automated surveillance of newly published preprints covering Neural Operators, PINN improvements, and high-performance PDE solvers as of **2026-12-11 12:55 UTC**:
 
-### 1. [Fourier Neural Operator for Parametric Partial Differential Equations](https://arxiv.org/abs/2010.08895)
-- **Authors**: Zongyi Li, Nikola Kovachki, Kamyar Azizzadenesheli, et al. (Foundational)
-- **Abstract Takeaway**: Formulates operator learning across infinite-dimensional function spaces via spectral convolutions in Fourier domain.
+### 1. [Energy-Guided Functional Flow Matching for Soliton Generation](http://arxiv.org/abs/2612.17043v1)
+- **Authors**: Alfredo Padilla-Loyola, Nicolás Valenzuela, Álvaro Márquez et al. (2026-12-10)
+- **Abstract Takeaway**: We study energy-guided Functional Flow Matching for generating solutions of the Korteweg--de Vries equation. A Fourier Neural Operator parameterizes a velocity field that transports a Gaussian referen...
 
-### 2. [Physics-Informed Neural Networks: A Deep Learning Framework for Solving Forward and Inverse Problems](https://arxiv.org/abs/1711.10561)
-- **Authors**: Maziar Raissi, Paris Perdikaris, George Em Karniadakis (Foundational)
-- **Abstract Takeaway**: Introduces continuous implicit neural fields supervised by exact differential equation residual graphs via automatic differentiation.
+### 2. [HIAC: Historical Innovation-Aware Correction for Grid-to-Station Weather Forecasting](http://arxiv.org/abs/2612.16952v1)
+- **Authors**: Wuyang Zhang, Jiahui Hang, Shuaiqi Niu et al. (2026-12-10)
+- **Abstract Takeaway**: Accurate station-level weather forecasting supports renewable energy power forecasting and weather-related disaster warnings. Weather foundation models provide regional gridded forecasts, but station ...
 
-### 3. [DeepXDE: A Deep Learning Library for Solving Differential Equations](https://arxiv.org/abs/1907.04502)
-- **Authors**: Lu Lu, Xuhui Meng, Zhiping Mao, George Em Karniadakis (Foundational)
-- **Abstract Takeaway**: Canonical open-source framework standardizing geometry domains, boundary conditions, and residual loss definitions.
+### 3. [Distributed learning-based contraction observer for interconnected autonomous nonlinear systems](http://arxiv.org/abs/2612.16833v1)
+- **Authors**: Yasmine Marani, Karl Henrik Johansson (2026-12-10)
+- **Abstract Takeaway**: The challenges of nonlinear observer design carry over to the distributed setting, with additional layers of complexity. In both multi-agent systems and systems with distributed sensing, recovering th...
+
+### 4. [Multi-physics-informed neural networks enable reliable hydrogen-flow prediction in proton exchange membrane water electrolysis](http://arxiv.org/abs/2612.16685v1)
+- **Authors**: Mohammad Abdul Baseer, Alex Alisson Bandeira Santos, Prashant Kumar et al. (2026-12-10)
+- **Abstract Takeaway**: Green hydrogen (GH2) production through proton exchange membrane water electrolysis (PEMWE) is important for low-carbon energy systems, yet accurate hydrogen (H2) output prediction remains challenging...
+
+### 5. [Improving physics-informed reconstruction of unsteady flows with time-varying normalization](http://arxiv.org/abs/2612.16617v1)
+- **Authors**: Shengbo Li, Yuanjun Dai, Dilong Guo et al. (2026-12-10)
+- **Abstract Takeaway**: Variable transformation provides a simple yet effective approach to improving the performance of physics-informed neural networks (PINNs) without incurring additional computational costs. However, exi...
+
+### 6. [Physics-informed calibration of the heavy-quarkonium potentials and a matched classical-quantum neural benchmark for the radial Schrödinger problem](http://arxiv.org/abs/2612.16017v1)
+- **Authors**: Tariq Mahmooda, Alfredo Raya, Hassab Alla M. A. Mahmoudc et al. (2026-12-10)
+- **Abstract Takeaway**: We calibrate 3 central q-qbar potentials and a Breit-Fermi spin-dependent extension against the c-cbar and b-bbar levels that lie below the open-flavor thresholds, using a differentiable finite-differ...
 
 ---
 
