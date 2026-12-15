@@ -1,6 +1,6 @@
 # Academic Computational Physics & AI4Science Solver Leaderboard
 
-> **Automated Status**: All 20/20 Benchmarks Verified (100% PASS) | **Last Pulse**: `2026-12-14 11:40 UTC`  
+> **Automated Status**: All 20/20 Benchmarks Verified (100% PASS) | **Last Pulse**: `2026-12-15 17:44 UTC`  
 > **Project Engine**: [From-FDM-to-FNO](https://github.com/shaoyitong2022-dot/From-FDM-to-FNO) | **Maintainer**: Yitong (SYSU Physics)
 
 This leaderboard provides a transparent, empirical performance comparison across **Classical Finite Difference (FDM)**, **Physics-Informed Neural Networks (PINN)**, and **Fourier Neural Operators (FNO)** under identical physical initial-boundary value conditions.
@@ -48,19 +48,31 @@ This leaderboard provides a transparent, empirical performance comparison across
 
 ## 3. Daily AI4Science & SciML Research Radar (arXiv Pulse)
 
-Automated surveillance of newly published preprints covering Neural Operators, PINN improvements, and high-performance PDE solvers as of **2026-12-14 11:40 UTC**:
+Automated surveillance of newly published preprints covering Neural Operators, PINN improvements, and high-performance PDE solvers as of **2026-12-15 17:44 UTC**:
 
-### 1. [Fourier Neural Operator for Parametric Partial Differential Equations](https://arxiv.org/abs/2010.08895)
-- **Authors**: Zongyi Li, Nikola Kovachki, Kamyar Azizzadenesheli, et al. (Foundational)
-- **Abstract Takeaway**: Formulates operator learning across infinite-dimensional function spaces via spectral convolutions in Fourier domain.
+### 1. [Online Learning of Deep Probabilistic Collision Models for Direct Molecular Simulation of Rarefied Gas Flows](http://arxiv.org/abs/2612.22759v1)
+- **Authors**: Nicholas Daultry Ball, Jonathan MacArt, Justin Sirignano (2026-12-14)
+- **Abstract Takeaway**: We develop a machine learning method to accelerate Direct Molecular Simulation (DMS) of rarefied gas flows with active rotational degrees of freedom. DMS evaluates molecular collisions through Classic...
 
-### 2. [Physics-Informed Neural Networks: A Deep Learning Framework for Solving Forward and Inverse Problems](https://arxiv.org/abs/1711.10561)
-- **Authors**: Maziar Raissi, Paris Perdikaris, George Em Karniadakis (Foundational)
-- **Abstract Takeaway**: Introduces continuous implicit neural fields supervised by exact differential equation residual graphs via automatic differentiation.
+### 2. [Merton's consumption-investment problem under Heston stochastic volatility: a physics-informed neural solution](http://arxiv.org/abs/2612.22749v1)
+- **Authors**: Mominul Rubel, Adam Meyers, Gabriel Nicolosi (2026-12-14)
+- **Abstract Takeaway**: Merton's optimal consumption-investment problem under Heston stochastic volatility admits no known closed-form solution when the risk premium is held constant and intermediate consumption is considere...
 
-### 3. [DeepXDE: A Deep Learning Library for Solving Differential Equations](https://arxiv.org/abs/1907.04502)
-- **Authors**: Lu Lu, Xuhui Meng, Zhiping Mao, George Em Karniadakis (Foundational)
-- **Abstract Takeaway**: Canonical open-source framework standardizing geometry domains, boundary conditions, and residual loss definitions.
+### 3. [A Shooting-Type Physics-Informed Neural Network for Quasinormal Modes of Massive Scalar Fields in Schwarzschild Spacetime](http://arxiv.org/abs/2612.22526v1)
+- **Authors**: M. B. Cruz (2026-12-14)
+- **Abstract Takeaway**: We present a shooting-type physics-informed neural network (PINN) for the fundamental quasinormal mode of a massive scalar field in Schwarzschild spacetime. The eigenfunction is represented separately...
+
+### 4. [A relaxation system approach in Physics-Informed Neural Networks for hyperbolic conservation laws](http://arxiv.org/abs/2612.22003v1)
+- **Authors**: Jorge F. Urbán, José A. Pons (2026-12-14)
+- **Abstract Takeaway**: We investigate how the choice of numerical dissipation affects the ability of physics-informed neural networks (PINNs) to resolve discontinuous solutions of hyperbolic conservation laws. We develop a ...
+
+### 5. [Global Topology Optimization of a Bayer Color Sorter Using Deep Learning Surrogates](http://arxiv.org/abs/2612.21904v1)
+- **Authors**: Evgeniy Levdik, Matteo Albani, Edmondo Trentin (2026-12-14)
+- **Abstract Takeaway**: This paper investigates the use of deep-learning surrogate models for efficient global topology optimization of photonic devices. We apply this approach to the design of a Bayer color sorter $\unicode...
+
+### 6. [Physics-Informed Machine Learning in Spintronics: From Modeling and Inverse Problems to Neuromorphic and Autonomous Systems](http://arxiv.org/abs/2612.21899v1)
+- **Authors**: Fengjun Zhuo, Zhenyu Dai, Mengchao Jiang et al. (2026-12-14)
+- **Abstract Takeaway**: Recent advances at the intersection of condensed matter physics and artificial intelligence are opening new directions in spintronics. As magnetic devices approach the nanometer scale, continued scali...
 
 ---
 
