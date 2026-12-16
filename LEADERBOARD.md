@@ -1,6 +1,6 @@
 # Academic Computational Physics & AI4Science Solver Leaderboard
 
-> **Automated Status**: All 20/20 Benchmarks Verified (100% PASS) | **Last Pulse**: `2026-12-15 17:44 UTC`  
+> **Automated Status**: All 20/20 Benchmarks Verified (100% PASS) | **Last Pulse**: `2026-12-16 10:38 UTC`  
 > **Project Engine**: [From-FDM-to-FNO](https://github.com/shaoyitong2022-dot/From-FDM-to-FNO) | **Maintainer**: Yitong (SYSU Physics)
 
 This leaderboard provides a transparent, empirical performance comparison across **Classical Finite Difference (FDM)**, **Physics-Informed Neural Networks (PINN)**, and **Fourier Neural Operators (FNO)** under identical physical initial-boundary value conditions.
@@ -48,31 +48,31 @@ This leaderboard provides a transparent, empirical performance comparison across
 
 ## 3. Daily AI4Science & SciML Research Radar (arXiv Pulse)
 
-Automated surveillance of newly published preprints covering Neural Operators, PINN improvements, and high-performance PDE solvers as of **2026-12-15 17:44 UTC**:
+Automated surveillance of newly published preprints covering Neural Operators, PINN improvements, and high-performance PDE solvers as of **2026-12-16 10:38 UTC**:
 
-### 1. [Online Learning of Deep Probabilistic Collision Models for Direct Molecular Simulation of Rarefied Gas Flows](http://arxiv.org/abs/2612.22759v1)
+### 1. [A variable-projection physics-informed neural network for the inverse Sturm-Liouville problem with two spectra](http://arxiv.org/abs/2612.24471v1)
+- **Authors**: Nikolaos Pallikarakis (2026-12-15)
+- **Abstract Takeaway**: We study the inverse problem of recovering the potential of a Sturm-Liouville operator from finitely many eigenvalues associated with two families of boundary conditions. As a baseline, we consider a ...
+
+### 2. [Complex Bloch-sphere encoding enables accurate hybrid quantum-classical reconstruction of laminar, separated, and turbulent flows from sparse measurements](http://arxiv.org/abs/2612.24382v1)
+- **Authors**: Biswanath Barman, Rajendra K. Ray (2026-12-15)
+- **Abstract Takeaway**: Hybrid quantum physics-informed neural networks (HQPINNs) combine variational quantum circuits with classical neural networks to reconstruct physical fields from sparse data by enforcing governing equ...
+
+### 3. [Payoff-Lifted Physics-Informed Deep Operator Networks for Option Pricing under Jump-Diffusion and Stochastic-Volatility Models](http://arxiv.org/abs/2612.23744v1)
+- **Authors**: Alok Kumar, Biswanath Barman, Rajendra K. Ray (2026-12-15)
+- **Abstract Takeaway**: Can a unified physics-informed learning framework resolve payoff irregularities, capture nonlocal jump dynamics, and accurately price options across diverse market conditions? We propose a payoff-lift...
+
+### 4. [Training PINNs to Model the Neutron Flux during a Reactor Transient over a 1-d Slab](http://arxiv.org/abs/2612.23560v1)
+- **Authors**: Jacob Whitehill, Xinyan Wang, Stephen Lam (2026-12-15)
+- **Abstract Takeaway**: We investigate how to apply physics informed neural networks (PINNs) to model the neutron flux over a 1-d slab during a reactor transient. In an idealized reactor scenario in which the true neutron fl...
+
+### 5. [Online Learning of Deep Probabilistic Collision Models for Direct Molecular Simulation of Rarefied Gas Flows](http://arxiv.org/abs/2612.22759v1)
 - **Authors**: Nicholas Daultry Ball, Jonathan MacArt, Justin Sirignano (2026-12-14)
 - **Abstract Takeaway**: We develop a machine learning method to accelerate Direct Molecular Simulation (DMS) of rarefied gas flows with active rotational degrees of freedom. DMS evaluates molecular collisions through Classic...
 
-### 2. [Merton's consumption-investment problem under Heston stochastic volatility: a physics-informed neural solution](http://arxiv.org/abs/2612.22749v1)
+### 6. [Merton's consumption-investment problem under Heston stochastic volatility: a physics-informed neural solution](http://arxiv.org/abs/2612.22749v1)
 - **Authors**: Mominul Rubel, Adam Meyers, Gabriel Nicolosi (2026-12-14)
 - **Abstract Takeaway**: Merton's optimal consumption-investment problem under Heston stochastic volatility admits no known closed-form solution when the risk premium is held constant and intermediate consumption is considere...
-
-### 3. [A Shooting-Type Physics-Informed Neural Network for Quasinormal Modes of Massive Scalar Fields in Schwarzschild Spacetime](http://arxiv.org/abs/2612.22526v1)
-- **Authors**: M. B. Cruz (2026-12-14)
-- **Abstract Takeaway**: We present a shooting-type physics-informed neural network (PINN) for the fundamental quasinormal mode of a massive scalar field in Schwarzschild spacetime. The eigenfunction is represented separately...
-
-### 4. [A relaxation system approach in Physics-Informed Neural Networks for hyperbolic conservation laws](http://arxiv.org/abs/2612.22003v1)
-- **Authors**: Jorge F. Urbán, José A. Pons (2026-12-14)
-- **Abstract Takeaway**: We investigate how the choice of numerical dissipation affects the ability of physics-informed neural networks (PINNs) to resolve discontinuous solutions of hyperbolic conservation laws. We develop a ...
-
-### 5. [Global Topology Optimization of a Bayer Color Sorter Using Deep Learning Surrogates](http://arxiv.org/abs/2612.21904v1)
-- **Authors**: Evgeniy Levdik, Matteo Albani, Edmondo Trentin (2026-12-14)
-- **Abstract Takeaway**: This paper investigates the use of deep-learning surrogate models for efficient global topology optimization of photonic devices. We apply this approach to the design of a Bayer color sorter $\unicode...
-
-### 6. [Physics-Informed Machine Learning in Spintronics: From Modeling and Inverse Problems to Neuromorphic and Autonomous Systems](http://arxiv.org/abs/2612.21899v1)
-- **Authors**: Fengjun Zhuo, Zhenyu Dai, Mengchao Jiang et al. (2026-12-14)
-- **Abstract Takeaway**: Recent advances at the intersection of condensed matter physics and artificial intelligence are opening new directions in spintronics. As magnetic devices approach the nanometer scale, continued scali...
 
 ---
 
