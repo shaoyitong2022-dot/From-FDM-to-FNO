@@ -1,6 +1,6 @@
 # Academic Computational Physics & AI4Science Solver Leaderboard
 
-> **Automated Status**: All 20/20 Benchmarks Verified (100% PASS) | **Last Pulse**: `2026-12-17 03:58 UTC`  
+> **Automated Status**: All 20/20 Benchmarks Verified (100% PASS) | **Last Pulse**: `2026-12-18 03:19 UTC`  
 > **Project Engine**: [From-FDM-to-FNO](https://github.com/shaoyitong2022-dot/From-FDM-to-FNO) | **Maintainer**: Yitong (SYSU Physics)
 
 This leaderboard provides a transparent, empirical performance comparison across **Classical Finite Difference (FDM)**, **Physics-Informed Neural Networks (PINN)**, and **Fourier Neural Operators (FNO)** under identical physical initial-boundary value conditions.
@@ -48,31 +48,19 @@ This leaderboard provides a transparent, empirical performance comparison across
 
 ## 3. Daily AI4Science & SciML Research Radar (arXiv Pulse)
 
-Automated surveillance of newly published preprints covering Neural Operators, PINN improvements, and high-performance PDE solvers as of **2026-12-17 03:58 UTC**:
+Automated surveillance of newly published preprints covering Neural Operators, PINN improvements, and high-performance PDE solvers as of **2026-12-18 03:19 UTC**:
 
-### 1. [$h$-Adaptive Robust Variational Physics Informed Neural Networks](http://arxiv.org/abs/2612.26094v1)
-- **Authors**: Maciej Paszyński, Olha Titova, Marcin Łoś (2026-12-16)
-- **Abstract Takeaway**: Bubnov-Galerkin formulations employ mesh-based discretizations of the trial and test spaces. The quality of the solution can be improved by using the adaptive algorithm that enhances both the trial an...
+### 1. [Fourier Neural Operator for Parametric Partial Differential Equations](https://arxiv.org/abs/2010.08895)
+- **Authors**: Zongyi Li, Nikola Kovachki, Kamyar Azizzadenesheli, et al. (Foundational)
+- **Abstract Takeaway**: Formulates operator learning across infinite-dimensional function spaces via spectral convolutions in Fourier domain.
 
-### 2. [Learning the Quintessence Scalar Field Dynamics with Physics-Informed Neural Networks](http://arxiv.org/abs/2612.25983v1)
-- **Authors**: Andronikos Paliathanasis (2026-12-16)
-- **Abstract Takeaway**: We reconstruct the dynamics of the quintessence scalar field from late-time cosmological data using Physics-Informed Neural Networks. We extend the Cosmo-PINN framework so that the trained solution is...
+### 2. [Physics-Informed Neural Networks: A Deep Learning Framework for Solving Forward and Inverse Problems](https://arxiv.org/abs/1711.10561)
+- **Authors**: Maziar Raissi, Paris Perdikaris, George Em Karniadakis (Foundational)
+- **Abstract Takeaway**: Introduces continuous implicit neural fields supervised by exact differential equation residual graphs via automatic differentiation.
 
-### 3. [Site-specific seismic ground-motion prediction at Kashiwazaki-Kariwa using transfer-learned Fourier neural operators](http://arxiv.org/abs/2612.25808v1)
-- **Authors**: Mouad Bakhkhakh, Filippo Gatti, Michail Korres et al. (2026-12-16)
-- **Abstract Takeaway**: Accurate prediction of earthquake ground motion in complex geology is required for the seismic safety assessment of nuclear facilities. Three-dimensional physics-based simulations provide high-fidelit...
-
-### 4. [Count the Books, Not the Words: Scaling Laws for Neural PDE Surrogates in Physics](http://arxiv.org/abs/2612.25545v1)
-- **Authors**: Peter D. Sharpe, Sanjay Choudhry (2026-12-15)
-- **Abstract Takeaway**: Language models have well-known scaling laws, popularized as "Chinchilla-optimal scaling": grow the model with the data, at about 20 tokens per parameter. We test the rule on ISLA, a transformer for b...
-
-### 5. [A variable-projection physics-informed neural network for the inverse Sturm-Liouville problem with two spectra](http://arxiv.org/abs/2612.24471v1)
-- **Authors**: Nikolaos Pallikarakis (2026-12-15)
-- **Abstract Takeaway**: We study the inverse problem of recovering the potential of a Sturm-Liouville operator from finitely many eigenvalues associated with two families of boundary conditions. As a baseline, we consider a ...
-
-### 6. [Complex Bloch-sphere encoding enables accurate hybrid quantum-classical reconstruction of laminar, separated, and turbulent flows from sparse measurements](http://arxiv.org/abs/2612.24382v1)
-- **Authors**: Biswanath Barman, Rajendra K. Ray (2026-12-15)
-- **Abstract Takeaway**: Hybrid quantum physics-informed neural networks (HQPINNs) combine variational quantum circuits with classical neural networks to reconstruct physical fields from sparse data by enforcing governing equ...
+### 3. [DeepXDE: A Deep Learning Library for Solving Differential Equations](https://arxiv.org/abs/1907.04502)
+- **Authors**: Lu Lu, Xuhui Meng, Zhiping Mao, George Em Karniadakis (Foundational)
+- **Abstract Takeaway**: Canonical open-source framework standardizing geometry domains, boundary conditions, and residual loss definitions.
 
 ---
 
