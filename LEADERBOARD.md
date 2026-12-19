@@ -1,6 +1,6 @@
 # Academic Computational Physics & AI4Science Solver Leaderboard
 
-> **Automated Status**: All 20/20 Benchmarks Verified (100% PASS) | **Last Pulse**: `2026-12-18 03:19 UTC`  
+> **Automated Status**: All 20/20 Benchmarks Verified (100% PASS) | **Last Pulse**: `2026-12-19 03:13 UTC`  
 > **Project Engine**: [From-FDM-to-FNO](https://github.com/shaoyitong2022-dot/From-FDM-to-FNO) | **Maintainer**: Yitong (SYSU Physics)
 
 This leaderboard provides a transparent, empirical performance comparison across **Classical Finite Difference (FDM)**, **Physics-Informed Neural Networks (PINN)**, and **Fourier Neural Operators (FNO)** under identical physical initial-boundary value conditions.
@@ -48,19 +48,31 @@ This leaderboard provides a transparent, empirical performance comparison across
 
 ## 3. Daily AI4Science & SciML Research Radar (arXiv Pulse)
 
-Automated surveillance of newly published preprints covering Neural Operators, PINN improvements, and high-performance PDE solvers as of **2026-12-18 03:19 UTC**:
+Automated surveillance of newly published preprints covering Neural Operators, PINN improvements, and high-performance PDE solvers as of **2026-12-19 03:13 UTC**:
 
-### 1. [Fourier Neural Operator for Parametric Partial Differential Equations](https://arxiv.org/abs/2010.08895)
-- **Authors**: Zongyi Li, Nikola Kovachki, Kamyar Azizzadenesheli, et al. (Foundational)
-- **Abstract Takeaway**: Formulates operator learning across infinite-dimensional function spaces via spectral convolutions in Fourier domain.
+### 1. [AFPA: Alternating FBSDE--PINN Algorithm for Structural Carbon Allowance Pricing](http://arxiv.org/abs/2612.29093v1)
+- **Authors**: Erwan Chartier, Matthias Ehrhardt (2026-12-17)
+- **Abstract Takeaway**: Structural models of emission trading systems determine the price of a carbon allowance based on market fundamentals, such as electricity demand, fuel prices, and cumulative emissions. Because the emi...
 
-### 2. [Physics-Informed Neural Networks: A Deep Learning Framework for Solving Forward and Inverse Problems](https://arxiv.org/abs/1711.10561)
-- **Authors**: Maziar Raissi, Paris Perdikaris, George Em Karniadakis (Foundational)
-- **Abstract Takeaway**: Introduces continuous implicit neural fields supervised by exact differential equation residual graphs via automatic differentiation.
+### 2. [Why physics-informed neural networks smear shocks: an analysis of the $L^2$ residual loss](http://arxiv.org/abs/2612.29023v1)
+- **Authors**: Kheir-Eddine Otmani, Abdelhalim Azzouz, Nourelhouda Groun et al. (2026-12-17)
+- **Abstract Takeaway**: For conservation laws with low viscosity, physics-informed neural networks (PINNs) typically predict smeared shocks, yet the exact solution has zero residual and is therefore a minimizer of the $L^2$ ...
 
-### 3. [DeepXDE: A Deep Learning Library for Solving Differential Equations](https://arxiv.org/abs/1907.04502)
-- **Authors**: Lu Lu, Xuhui Meng, Zhiping Mao, George Em Karniadakis (Foundational)
-- **Abstract Takeaway**: Canonical open-source framework standardizing geometry domains, boundary conditions, and residual loss definitions.
+### 3. [Don't Worry About the Future, Live in the Present: FNO Is Already a Strong Baseline for Learning SPDEs](http://arxiv.org/abs/2612.27907v1)
+- **Authors**: Dai Shi, Luke Thompson, Zhiyong Wang et al. (2026-12-17)
+- **Abstract Takeaway**: In learning stochastic partial differential equations (SPDEs), the Fourier neural operator (FNO) usually underperforms SPDE-specific models such as the neural operator with regularity structure (NORS)...
+
+### 4. [Adaptive Asymmetric Loss Balancing for Physics-Informed Neural Networks](http://arxiv.org/abs/2612.27867v1)
+- **Authors**: Ben Duffus, Simon Denman, Ethan Goan et al. (2026-12-17)
+- **Abstract Takeaway**: Physics-informed neural networks (PINNs) enforce physical laws by minimising a composite loss function; however, the loss terms (the PDE residual, boundary and initial conditions, and observational da...
+
+### 5. [SOLAR: Neural Operator Training with Solver Online Labeling and Replay](http://arxiv.org/abs/2612.27738v1)
+- **Authors**: Átila Ambrósio Luna, Ulisses Braga-Neto, Maziar Raissi et al. (2026-12-17)
+- **Abstract Takeaway**: We propose a novel training paradigm for neural operators where the learning targets are provided by a classical PDE solver applied on the neural operator outputs themselves. Training with solver onli...
+
+### 6. [One Rule for Every Scale: Recovering Fine Detail with Self-Similarity](http://arxiv.org/abs/2612.26730v1)
+- **Authors**: Miguel Liu-Schiaffini, Nikola Kovachki, Stefano Ermon (2026-12-16)
+- **Abstract Takeaway**: Neural networks used for modeling natural signals often correctly learn coarse spatial scales but struggle to resolve fine scales, leading to blur, missing detail, or rollout drift. This attenuation o...
 
 ---
 
