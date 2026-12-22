@@ -1,6 +1,6 @@
 # Academic Computational Physics & AI4Science Solver Leaderboard
 
-> **Automated Status**: All 20/20 Benchmarks Verified (100% PASS) | **Last Pulse**: `2026-12-21 03:14 UTC`  
+> **Automated Status**: All 20/20 Benchmarks Verified (100% PASS) | **Last Pulse**: `2026-12-22 04:56 UTC`  
 > **Project Engine**: [From-FDM-to-FNO](https://github.com/shaoyitong2022-dot/From-FDM-to-FNO) | **Maintainer**: Yitong (SYSU Physics)
 
 This leaderboard provides a transparent, empirical performance comparison across **Classical Finite Difference (FDM)**, **Physics-Informed Neural Networks (PINN)**, and **Fourier Neural Operators (FNO)** under identical physical initial-boundary value conditions.
@@ -48,19 +48,31 @@ This leaderboard provides a transparent, empirical performance comparison across
 
 ## 3. Daily AI4Science & SciML Research Radar (arXiv Pulse)
 
-Automated surveillance of newly published preprints covering Neural Operators, PINN improvements, and high-performance PDE solvers as of **2026-12-21 03:14 UTC**:
+Automated surveillance of newly published preprints covering Neural Operators, PINN improvements, and high-performance PDE solvers as of **2026-12-22 04:56 UTC**:
 
-### 1. [Fourier Neural Operator for Parametric Partial Differential Equations](https://arxiv.org/abs/2010.08895)
-- **Authors**: Zongyi Li, Nikola Kovachki, Kamyar Azizzadenesheli, et al. (Foundational)
-- **Abstract Takeaway**: Formulates operator learning across infinite-dimensional function spaces via spectral convolutions in Fourier domain.
+### 1. [Machine learning prospects in black hole X-ray modelling](http://arxiv.org/abs/2612.32461v1)
+- **Authors**: Swarnim Shashank, Temurbek Mirzaev, Honghui Liu (2026-12-19)
+- **Abstract Takeaway**: X-ray spectra of accreting black holes carry information on the spacetime, the geometry of the inner accretion flow and the state of the illuminated gas. However, the physical models used for data ana...
 
-### 2. [Physics-Informed Neural Networks: A Deep Learning Framework for Solving Forward and Inverse Problems](https://arxiv.org/abs/1711.10561)
-- **Authors**: Maziar Raissi, Paris Perdikaris, George Em Karniadakis (Foundational)
-- **Abstract Takeaway**: Introduces continuous implicit neural fields supervised by exact differential equation residual graphs via automatic differentiation.
+### 2. [Inverse Estimation of Speed of Sound using Physics-Informed Neural Networks and Linearized Euler Equations](http://arxiv.org/abs/2612.32367v1)
+- **Authors**: Avinash Potluri, Arturo Rodriguez, Venkata Sai Subbarao A. Chennapragada et al. (2026-12-19)
+- **Abstract Takeaway**: Inverse acoustic problems are important in aero- and hydro-acoustics, wave propagation, environmental acoustics, and non-intrusive material characterization, where unknown physical parameters must be ...
 
-### 3. [DeepXDE: A Deep Learning Library for Solving Differential Equations](https://arxiv.org/abs/1907.04502)
-- **Authors**: Lu Lu, Xuhui Meng, Zhiping Mao, George Em Karniadakis (Foundational)
-- **Abstract Takeaway**: Canonical open-source framework standardizing geometry domains, boundary conditions, and residual loss definitions.
+### 3. [GLDNet: Lightweight Thermal Image Super-Resolution via Efficient Global-Local Decoupled Modeling](http://arxiv.org/abs/2612.32323v1)
+- **Authors**: Chongcong Jiang, Hong Wu (2026-12-19)
+- **Abstract Takeaway**: Thermal image super-resolution (TISR) aims to recover spatial details from the inherently low-resolution outputs of thermal cameras. However, achieving high reconstruction quality under limited comput...
+
+### 4. [Convergence-theory-aligned learning for multigrid smoothers: generalization from minimal data](http://arxiv.org/abs/2612.31040v1)
+- **Authors**: Cuong T. Nguyen, Suvranu De (2026-12-18)
+- **Abstract Takeaway**: Machine learning for partial differential equations has largely sought to replace numerical solvers with learned approximations. Physics-informed neural networks require problem-specific optimization;...
+
+### 5. [Residual-Correction Training for Finite Basis Physics-Informed Neural Networks (RC-FBPINNs): Parametric Helmholtz Problems with Perfectly Matched Layers](http://arxiv.org/abs/2612.30878v1)
+- **Authors**: Victorita Dolean, Daria Hrebenshchykova, Stéphane Lanteri et al. (2026-12-18)
+- **Abstract Takeaway**: Physics-Informed Neural Networks (PINNs) offer a mesh-free framework for solving partial differential equations but often face significant training difficulties when applied to high-frequency time-har...
+
+### 6. [Physics-informed neural networks for Gibbs energy minimization: From single-phase, fixed-feed to multiphase equilibrium](http://arxiv.org/abs/2612.30632v1)
+- **Authors**: Leonardo Boledi, Jenna Poonoosamy (2026-12-18)
+- **Abstract Takeaway**: Neural networks for chemical equilibrium can accelerate reactive flow simulations, but data-driven (DD) approaches require labelled equilibrium solutions and do not guarantee element balance. We intro...
 
 ---
 
