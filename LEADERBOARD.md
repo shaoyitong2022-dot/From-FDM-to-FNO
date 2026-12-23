@@ -1,6 +1,6 @@
 # Academic Computational Physics & AI4Science Solver Leaderboard
 
-> **Automated Status**: All 20/20 Benchmarks Verified (100% PASS) | **Last Pulse**: `2026-12-22 04:56 UTC`  
+> **Automated Status**: All 20/20 Benchmarks Verified (100% PASS) | **Last Pulse**: `2026-12-23 04:07 UTC`  
 > **Project Engine**: [From-FDM-to-FNO](https://github.com/shaoyitong2022-dot/From-FDM-to-FNO) | **Maintainer**: Yitong (SYSU Physics)
 
 This leaderboard provides a transparent, empirical performance comparison across **Classical Finite Difference (FDM)**, **Physics-Informed Neural Networks (PINN)**, and **Fourier Neural Operators (FNO)** under identical physical initial-boundary value conditions.
@@ -48,31 +48,31 @@ This leaderboard provides a transparent, empirical performance comparison across
 
 ## 3. Daily AI4Science & SciML Research Radar (arXiv Pulse)
 
-Automated surveillance of newly published preprints covering Neural Operators, PINN improvements, and high-performance PDE solvers as of **2026-12-22 04:56 UTC**:
+Automated surveillance of newly published preprints covering Neural Operators, PINN improvements, and high-performance PDE solvers as of **2026-12-23 04:07 UTC**:
 
-### 1. [Machine learning prospects in black hole X-ray modelling](http://arxiv.org/abs/2612.32461v1)
-- **Authors**: Swarnim Shashank, Temurbek Mirzaev, Honghui Liu (2026-12-19)
-- **Abstract Takeaway**: X-ray spectra of accreting black holes carry information on the spacetime, the geometry of the inner accretion flow and the state of the illuminated gas. However, the physical models used for data ana...
+### 1. [Physics-informed neural modeling of confocal point spread functions for image formation and deconvolution](http://arxiv.org/abs/2612.37134v1)
+- **Authors**: F. Z. Goffi, M. Soltaninezhad, E. Corbetta et al. (2026-12-22)
+- **Abstract Takeaway**: We present a physics-informed neural network (PINN) for effective object-space confocal microscope point spread function (PSF) modeling from the axisymmetric paraxial Helmholtz equation. The network p...
 
-### 2. [Inverse Estimation of Speed of Sound using Physics-Informed Neural Networks and Linearized Euler Equations](http://arxiv.org/abs/2612.32367v1)
-- **Authors**: Avinash Potluri, Arturo Rodriguez, Venkata Sai Subbarao A. Chennapragada et al. (2026-12-19)
-- **Abstract Takeaway**: Inverse acoustic problems are important in aero- and hydro-acoustics, wave propagation, environmental acoustics, and non-intrusive material characterization, where unknown physical parameters must be ...
+### 2. [Certifying Physics-Informed Surrogates for PDE-Constrained Optimization](http://arxiv.org/abs/2612.36920v1)
+- **Authors**: Smajil Halilovic, Oliver Heinzel (2026-12-22)
+- **Abstract Takeaway**: Physics-informed neural surrogates can reduce the cost of PDE-constrained optimization, but an optimizer itself can drive iterates into regions where the surrogate is least reliable. We introduce SA-C...
 
-### 3. [GLDNet: Lightweight Thermal Image Super-Resolution via Efficient Global-Local Decoupled Modeling](http://arxiv.org/abs/2612.32323v1)
-- **Authors**: Chongcong Jiang, Hong Wu (2026-12-19)
-- **Abstract Takeaway**: Thermal image super-resolution (TISR) aims to recover spatial details from the inherently low-resolution outputs of thermal cameras. However, achieving high reconstruction quality under limited comput...
+### 3. [Rapid prediction of seismic wavefields in 3D geological and topographical settings using a Tensorized Fourier Neural Operator](http://arxiv.org/abs/2612.36822v1)
+- **Authors**: Marco Migliavacca, Luca Brambilla, Filippo Gatti et al. (2026-12-22)
+- **Abstract Takeaway**: Physics-based 3D simulations of seismic wave propagation provide realistic ground-motion predictions, but their computational cost limits their use when many earthquake scenarios must be explored. To ...
 
-### 4. [Convergence-theory-aligned learning for multigrid smoothers: generalization from minimal data](http://arxiv.org/abs/2612.31040v1)
-- **Authors**: Cuong T. Nguyen, Suvranu De (2026-12-18)
-- **Abstract Takeaway**: Machine learning for partial differential equations has largely sought to replace numerical solvers with learned approximations. Physics-informed neural networks require problem-specific optimization;...
+### 4. [Neural Subdomain Solvers for Schwarz Methods: A Study of Generalization and Convergence](http://arxiv.org/abs/2612.35305v1)
+- **Authors**: Yujie Gong, Axel Klawonn, Martin Lanser et al. (2026-12-21)
+- **Abstract Takeaway**: Domain decomposition methods are widely used for the efficient solution of large-scale systems of partial differential equations with additive Schwarz methods being among the established approaches fo...
 
-### 5. [Residual-Correction Training for Finite Basis Physics-Informed Neural Networks (RC-FBPINNs): Parametric Helmholtz Problems with Perfectly Matched Layers](http://arxiv.org/abs/2612.30878v1)
-- **Authors**: Victorita Dolean, Daria Hrebenshchykova, Stéphane Lanteri et al. (2026-12-18)
-- **Abstract Takeaway**: Physics-Informed Neural Networks (PINNs) offer a mesh-free framework for solving partial differential equations but often face significant training difficulties when applied to high-frequency time-har...
+### 5. [Bootstrap Neural PDE Solvers for Efficient Simulation of Magnetically Confined Plasmas](http://arxiv.org/abs/2612.35024v1)
+- **Authors**: Ruiqi Feng, Xinan Dai, Tao Zhang et al. (2026-12-21)
+- **Abstract Takeaway**: In magnetic-confinement fusion, predicting turbulent, high-dimensional kinetic behavior of plasma is central to both device operation and physics research. Yet, traditional numerical simulation is pro...
 
-### 6. [Physics-informed neural networks for Gibbs energy minimization: From single-phase, fixed-feed to multiphase equilibrium](http://arxiv.org/abs/2612.30632v1)
-- **Authors**: Leonardo Boledi, Jenna Poonoosamy (2026-12-18)
-- **Abstract Takeaway**: Neural networks for chemical equilibrium can accelerate reactive flow simulations, but data-driven (DD) approaches require labelled equilibrium solutions and do not guarantee element balance. We intro...
+### 6. [Physics Inspired Spatiotemporal Graph Forecasting of Monthly NO2 Across European Monitoring Stations](http://arxiv.org/abs/2612.34496v1)
+- **Authors**: Mahima Kumavat, Khushwant Pilaniwala, Aditya Maheshwari (2026-12-21)
+- **Abstract Takeaway**: We propose Chronos-GNN-PINN (CGP), a novel hybrid fusion architecture that integrates a pretrained Chronos-Bolt-Tiny model, a Graph Attention Network (GAT), and Physics Informed Neural Network (PINN) ...
 
 ---
 
