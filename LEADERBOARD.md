@@ -1,6 +1,6 @@
 # Academic Computational Physics & AI4Science Solver Leaderboard
 
-> **Automated Status**: All 20/20 Benchmarks Verified (100% PASS) | **Last Pulse**: `2026-12-24 04:14 UTC`  
+> **Automated Status**: All 20/20 Benchmarks Verified (100% PASS) | **Last Pulse**: `2026-12-25 03:57 UTC`  
 > **Project Engine**: [From-FDM-to-FNO](https://github.com/shaoyitong2022-dot/From-FDM-to-FNO) | **Maintainer**: Yitong (SYSU Physics)
 
 This leaderboard provides a transparent, empirical performance comparison across **Classical Finite Difference (FDM)**, **Physics-Informed Neural Networks (PINN)**, and **Fourier Neural Operators (FNO)** under identical physical initial-boundary value conditions.
@@ -48,19 +48,31 @@ This leaderboard provides a transparent, empirical performance comparison across
 
 ## 3. Daily AI4Science & SciML Research Radar (arXiv Pulse)
 
-Automated surveillance of newly published preprints covering Neural Operators, PINN improvements, and high-performance PDE solvers as of **2026-12-24 04:14 UTC**:
+Automated surveillance of newly published preprints covering Neural Operators, PINN improvements, and high-performance PDE solvers as of **2026-12-25 03:57 UTC**:
 
-### 1. [Fourier Neural Operator for Parametric Partial Differential Equations](https://arxiv.org/abs/2010.08895)
-- **Authors**: Zongyi Li, Nikola Kovachki, Kamyar Azizzadenesheli, et al. (Foundational)
-- **Abstract Takeaway**: Formulates operator learning across infinite-dimensional function spaces via spectral convolutions in Fourier domain.
+### 1. [Quantized Tensor-Train Compressed Neural Operators for 3D Extended-Magnetohydrodynamics Simulation](http://arxiv.org/abs/2612.39875v1)
+- **Authors**: Kevin Acosta, Yingheng Tang, Zhe Bai et al. (2026-12-23)
+- **Abstract Takeaway**: The sparsified time-dependent Fourier neural operator (STFNO) learns the time evolution of coupled multi-field systems of partial differential equations, such as the extended-magnetohydrodynamics equa...
 
-### 2. [Physics-Informed Neural Networks: A Deep Learning Framework for Solving Forward and Inverse Problems](https://arxiv.org/abs/1711.10561)
-- **Authors**: Maziar Raissi, Paris Perdikaris, George Em Karniadakis (Foundational)
-- **Abstract Takeaway**: Introduces continuous implicit neural fields supervised by exact differential equation residual graphs via automatic differentiation.
+### 2. [SVPINO: A Sensor-layout Variable Physics-informed Neural Operator for Spatial-temporal Electric Field Reconstruction](http://arxiv.org/abs/2612.38756v1)
+- **Authors**: Shiyuan Piao, Sebastian Mauricio Salas Laurens, Amritam Das et al. (2026-12-23)
+- **Abstract Takeaway**: Reconstruction of electric fields plays an important role in the analysis, diagnosis, and monitoring of electromagnetic systems and especially in the characterization of their electromagnetic compatib...
 
-### 3. [DeepXDE: A Deep Learning Library for Solving Differential Equations](https://arxiv.org/abs/1907.04502)
-- **Authors**: Lu Lu, Xuhui Meng, Zhiping Mao, George Em Karniadakis (Foundational)
-- **Abstract Takeaway**: Canonical open-source framework standardizing geometry domains, boundary conditions, and residual loss definitions.
+### 3. [Cross-Scenario Power System Trajectory Prediction With Hierarchical Neural Structured Differential Equations](http://arxiv.org/abs/2612.38551v1)
+- **Authors**: Weicheng Liu, Di Liu, Zhanhe Li et al. (2026-12-23)
+- **Abstract Takeaway**: Power system transients vary with renewable output and combinations of contingencies and network topologies. Neural predictors often encode nonlinear device dynamics and scenario-specific electrical c...
+
+### 4. [Certified Stabilization of Nonlinear Discrete-Time Systems with Input and State Constraints via Set-Based Value Functions and Physics-Informed Neural Networks](http://arxiv.org/abs/2612.38139v1)
+- **Authors**: Stryder Hamilton, Mohamed Serry, S. Sivaranjani et al. (2026-12-23)
+- **Abstract Takeaway**: Stabilizing nonlinear discrete-time systems over their entire domain of stabilization (DOS), or a substantial portion thereof, remains challenging, particularly under input constraints and when formal...
+
+### 5. [Error analysis of PINNs for HJB equations via forward-backward splitting](http://arxiv.org/abs/2612.37292v1)
+- **Authors**: Samuele Cipriani, Philipp Schmocker (2026-12-22)
+- **Abstract Takeaway**: We combine physics-informed neural networks (PINNs) with forward-backward (FB) splitting to solve Hamilton--Jacobi--Bellman (HJB) equations in stochastic optimal control. We establish consistency usin...
+
+### 6. [Physics-informed neural modeling of confocal point spread functions for image formation and deconvolution](http://arxiv.org/abs/2612.37134v1)
+- **Authors**: F. Z. Goffi, M. Soltaninezhad, E. Corbetta et al. (2026-12-22)
+- **Abstract Takeaway**: We present a physics-informed neural network (PINN) for effective object-space confocal microscope point spread function (PSF) modeling from the axisymmetric paraxial Helmholtz equation. The network p...
 
 ---
 
