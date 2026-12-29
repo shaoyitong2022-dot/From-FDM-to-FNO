@@ -1,6 +1,6 @@
 # Academic Computational Physics & AI4Science Solver Leaderboard
 
-> **Automated Status**: All 20/20 Benchmarks Verified (100% PASS) | **Last Pulse**: `2026-12-28 03:58 UTC`  
+> **Automated Status**: All 20/20 Benchmarks Verified (100% PASS) | **Last Pulse**: `2026-12-29 05:21 UTC`  
 > **Project Engine**: [From-FDM-to-FNO](https://github.com/shaoyitong2022-dot/From-FDM-to-FNO) | **Maintainer**: Yitong (SYSU Physics)
 
 This leaderboard provides a transparent, empirical performance comparison across **Classical Finite Difference (FDM)**, **Physics-Informed Neural Networks (PINN)**, and **Fourier Neural Operators (FNO)** under identical physical initial-boundary value conditions.
@@ -48,31 +48,31 @@ This leaderboard provides a transparent, empirical performance comparison across
 
 ## 3. Daily AI4Science & SciML Research Radar (arXiv Pulse)
 
-Automated surveillance of newly published preprints covering Neural Operators, PINN improvements, and high-performance PDE solvers as of **2026-12-28 03:58 UTC**:
+Automated surveillance of newly published preprints covering Neural Operators, PINN improvements, and high-performance PDE solvers as of **2026-12-29 05:21 UTC**:
 
-### 1. [Quantized Tensor-Train Compressed Neural Operators for 3D Extended-Magnetohydrodynamics Simulation](http://arxiv.org/abs/2612.39875v1)
-- **Authors**: Kevin Acosta, Yingheng Tang, Zhe Bai et al. (2026-12-23)
-- **Abstract Takeaway**: The sparsified time-dependent Fourier neural operator (STFNO) learns the time evolution of coupled multi-field systems of partial differential equations, such as the extended-magnetohydrodynamics equa...
+### 1. [Parameterized Physics-Informed Learning with a Unified Set-Based Representation Across Physical Parameters and Dimensions](http://arxiv.org/abs/2612.43235v1)
+- **Authors**: Zhangyong Liang, Huanhuan Gao (2026-12-27)
+- **Abstract Takeaway**: The design of physical systems can require repeated solutions of partial differential equations (PDEs) across physical parameters and system sizes. Changes in system size can alter the number of state...
 
-### 2. [SVPINO: A Sensor-layout Variable Physics-informed Neural Operator for Spatial-temporal Electric Field Reconstruction](http://arxiv.org/abs/2612.38756v1)
-- **Authors**: Shiyuan Piao, Sebastian Mauricio Salas Laurens, Amritam Das et al. (2026-12-23)
-- **Abstract Takeaway**: Reconstruction of electric fields plays an important role in the analysis, diagnosis, and monitoring of electromagnetic systems and especially in the characterization of their electromagnetic compatib...
+### 2. [Why PINNs Misplace Viscous Burgers Shocks](http://arxiv.org/abs/2612.42766v1)
+- **Authors**: André José Pereira de Oliveira (2026-12-26)
+- **Abstract Takeaway**: Physics-informed neural networks can reproduce the width of a viscous shock and misplace it. We investigate how the spatial concentration of the Burgers equation residual affects the information on sh...
 
-### 3. [Cross-Scenario Power System Trajectory Prediction With Hierarchical Neural Structured Differential Equations](http://arxiv.org/abs/2612.38551v1)
-- **Authors**: Weicheng Liu, Di Liu, Zhanhe Li et al. (2026-12-23)
-- **Abstract Takeaway**: Power system transients vary with renewable output and combinations of contingencies and network topologies. Neural predictors often encode nonlinear device dynamics and scenario-specific electrical c...
+### 3. [Admissible Singular Enrichment for Physics-Informed Neural Networks](http://arxiv.org/abs/2612.42761v1)
+- **Authors**: André J. P. de Oliveira (2026-12-26)
+- **Abstract Takeaway**: Incompatible data at a vertex can produce singularities that impair approximation by physics-informed neural networks. We show that an approximation enriched with a singular function can satisfy the d...
 
-### 4. [Certified Stabilization of Nonlinear Discrete-Time Systems with Input and State Constraints via Set-Based Value Functions and Physics-Informed Neural Networks](http://arxiv.org/abs/2612.38139v1)
-- **Authors**: Stryder Hamilton, Mohamed Serry, S. Sivaranjani et al. (2026-12-23)
-- **Abstract Takeaway**: Stabilizing nonlinear discrete-time systems over their entire domain of stabilization (DOS), or a substantial portion thereof, remains challenging, particularly under input constraints and when formal...
+### 4. [Hybrid Physics-Informed Neural Networks for Learning the Generating Function in Optimal Control](http://arxiv.org/abs/2612.42713v1)
+- **Authors**: Jiro Takada, Kenji Fujimoto, Ichiro Maruta (2026-12-26)
+- **Abstract Takeaway**: This paper proposes a method for learning the generating function of optimal control problems within the framework of hybrid physics-informed neural networks (Hybrid PINNs). The generating function is...
 
-### 5. [Error analysis of PINNs for HJB equations via forward-backward splitting](http://arxiv.org/abs/2612.37292v1)
-- **Authors**: Samuele Cipriani, Philipp Schmocker (2026-12-22)
-- **Abstract Takeaway**: We combine physics-informed neural networks (PINNs) with forward-backward (FB) splitting to solve Hamilton--Jacobi--Bellman (HJB) equations in stochastic optimal control. We establish consistency usin...
+### 5. [FIRE: Physics-Informed Inference of Fokker-Planck Transport Coefficients for Outer Radiation Belt Electrons from Van Allen Probes Observations](http://arxiv.org/abs/2612.42092v1)
+- **Authors**: Luis Eduardo Antunes Vieira, José Paulo Marchezi, Ligia Alves da Silva et al. (2026-12-25)
+- **Abstract Takeaway**: Relativistic electrons in the outer radiation belt are shaped by radial transport, local acceleration, and loss, observed only through their net effect on the flux. We present FIRE (Fokker-Planck Infe...
 
-### 6. [Physics-informed neural modeling of confocal point spread functions for image formation and deconvolution](http://arxiv.org/abs/2612.37134v1)
-- **Authors**: F. Z. Goffi, M. Soltaninezhad, E. Corbetta et al. (2026-12-22)
-- **Abstract Takeaway**: We present a physics-informed neural network (PINN) for effective object-space confocal microscope point spread function (PSF) modeling from the axisymmetric paraxial Helmholtz equation. The network p...
+### 6. [Goal-oriented minimax collocation for multidimensional semilinear waves](http://arxiv.org/abs/2612.41932v1)
+- **Authors**: Runze Zhao (2026-12-25)
+- **Abstract Takeaway**: In this study, we develop a minimax rule for sharing collocation points among several terminal observations of a semilinear wave. For each receiver, a backward adjoint weights the residual of a physic...
 
 ---
 
