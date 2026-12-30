@@ -1,6 +1,6 @@
 # Academic Computational Physics & AI4Science Solver Leaderboard
 
-> **Automated Status**: All 20/20 Benchmarks Verified (100% PASS) | **Last Pulse**: `2026-12-29 05:21 UTC`  
+> **Automated Status**: All 20/20 Benchmarks Verified (100% PASS) | **Last Pulse**: `2026-12-30 04:16 UTC`  
 > **Project Engine**: [From-FDM-to-FNO](https://github.com/shaoyitong2022-dot/From-FDM-to-FNO) | **Maintainer**: Yitong (SYSU Physics)
 
 This leaderboard provides a transparent, empirical performance comparison across **Classical Finite Difference (FDM)**, **Physics-Informed Neural Networks (PINN)**, and **Fourier Neural Operators (FNO)** under identical physical initial-boundary value conditions.
@@ -48,31 +48,31 @@ This leaderboard provides a transparent, empirical performance comparison across
 
 ## 3. Daily AI4Science & SciML Research Radar (arXiv Pulse)
 
-Automated surveillance of newly published preprints covering Neural Operators, PINN improvements, and high-performance PDE solvers as of **2026-12-29 05:21 UTC**:
+Automated surveillance of newly published preprints covering Neural Operators, PINN improvements, and high-performance PDE solvers as of **2026-12-30 04:16 UTC**:
 
-### 1. [Parameterized Physics-Informed Learning with a Unified Set-Based Representation Across Physical Parameters and Dimensions](http://arxiv.org/abs/2612.43235v1)
-- **Authors**: Zhangyong Liang, Huanhuan Gao (2026-12-27)
-- **Abstract Takeaway**: The design of physical systems can require repeated solutions of partial differential equations (PDEs) across physical parameters and system sizes. Changes in system size can alter the number of state...
+### 1. [Wireless AI for Science: Toward a New Paradigm for Wireless Research](http://arxiv.org/abs/2612.46209v1)
+- **Authors**: Jie Xu, Zixiang Ren, Yuan Guo et al. (2026-12-29)
+- **Abstract Takeaway**: Artificial intelligence (AI) for science (AI4Science) has recently achieved great success in mathematics, physics, chemistry, biology, and materials science, in which large language model (LLM) agents...
 
-### 2. [Why PINNs Misplace Viscous Burgers Shocks](http://arxiv.org/abs/2612.42766v1)
-- **Authors**: André José Pereira de Oliveira (2026-12-26)
-- **Abstract Takeaway**: Physics-informed neural networks can reproduce the width of a viscous shock and misplace it. We investigate how the spatial concentration of the Burgers equation residual affects the information on sh...
+### 2. [Operator Approximation Methods for Nonlinear Filtering](http://arxiv.org/abs/2612.46039v1)
+- **Authors**: Xiaopei Jiao (2026-12-29)
+- **Abstract Takeaway**: Nonlinear filtering plays a fundamental role in state estimation of dynamical systems, with applications in aerospace engineering, radar tracking, navigation, and weather prediction. A central computa...
 
-### 3. [Admissible Singular Enrichment for Physics-Informed Neural Networks](http://arxiv.org/abs/2612.42761v1)
-- **Authors**: André J. P. de Oliveira (2026-12-26)
-- **Abstract Takeaway**: Incompatible data at a vertex can produce singularities that impair approximation by physics-informed neural networks. We show that an approximation enriched with a singular function can satisfy the d...
+### 3. [Neural approximation of Neumann--Poincaré operators in the operator norm](http://arxiv.org/abs/2612.45983v1)
+- **Authors**: Doosung Choi, Dohyeong Han, Mikyoung Lim (2026-12-29)
+- **Abstract Takeaway**: We investigate the approximation of Neumann--Poincaré (NP) operators by neural networks in the operator norm, uniformly over a class of planar shapes. Since the NP operators of different shapes act on...
 
-### 4. [Hybrid Physics-Informed Neural Networks for Learning the Generating Function in Optimal Control](http://arxiv.org/abs/2612.42713v1)
-- **Authors**: Jiro Takada, Kenji Fujimoto, Ichiro Maruta (2026-12-26)
-- **Abstract Takeaway**: This paper proposes a method for learning the generating function of optimal control problems within the framework of hybrid physics-informed neural networks (Hybrid PINNs). The generating function is...
+### 4. [Localizable primal and ultraweak RVPINNs for diffusion-advection-reaction equations](http://arxiv.org/abs/2612.45813v1)
+- **Authors**: Francisca Álvarez, Paulina Sepúlveda, Sebastián Jara et al. (2026-12-29)
+- **Abstract Takeaway**: We develop primal and ultraweak robust variational physics-informed neural network formulations for stationary diffusion-advection-reaction equations. A single network approximates the scalar field an...
 
-### 5. [FIRE: Physics-Informed Inference of Fokker-Planck Transport Coefficients for Outer Radiation Belt Electrons from Van Allen Probes Observations](http://arxiv.org/abs/2612.42092v1)
-- **Authors**: Luis Eduardo Antunes Vieira, José Paulo Marchezi, Ligia Alves da Silva et al. (2026-12-25)
-- **Abstract Takeaway**: Relativistic electrons in the outer radiation belt are shaped by radial transport, local acceleration, and loss, observed only through their net effect on the flux. We present FIRE (Fokker-Planck Infe...
+### 5. [A two-level graph-kernel Fourier neural operator for multiscale operator learning](http://arxiv.org/abs/2612.45564v1)
+- **Authors**: Yeyu Zhang, Changhong Mou (2026-12-28)
+- **Abstract Takeaway**: The Fourier neural operator learns solution operators of partial differential equations with a global convolution that keeps only the lowest Fourier modes and is the same at every point. Both properti...
 
-### 6. [Goal-oriented minimax collocation for multidimensional semilinear waves](http://arxiv.org/abs/2612.41932v1)
-- **Authors**: Runze Zhao (2026-12-25)
-- **Abstract Takeaway**: In this study, we develop a minimax rule for sharing collocation points among several terminal observations of a semilinear wave. For each receiver, a backward adjoint weights the residual of a physic...
+### 6. [Self-Supervised Learning for Mapping of Space-charge Distortions in Liquid Argon Time Projection Chambers](http://arxiv.org/abs/2612.45466v1)
+- **Authors**: Jack Cleeve, Seokju Chung, Svanik Tandon et al. (2026-12-28)
+- **Abstract Takeaway**: Space-charge effects in liquid argon time projection chambers (LArTPCs) distort the electric field that drifts ionization electrons to the anode. This affects ionization charge recombination and shift...
 
 ---
 
