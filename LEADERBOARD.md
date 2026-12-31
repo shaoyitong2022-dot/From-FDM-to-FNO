@@ -1,6 +1,6 @@
 # Academic Computational Physics & AI4Science Solver Leaderboard
 
-> **Automated Status**: All 20/20 Benchmarks Verified (100% PASS) | **Last Pulse**: `2026-12-30 04:16 UTC`  
+> **Automated Status**: All 20/20 Benchmarks Verified (100% PASS) | **Last Pulse**: `2026-12-31 04:26 UTC`  
 > **Project Engine**: [From-FDM-to-FNO](https://github.com/shaoyitong2022-dot/From-FDM-to-FNO) | **Maintainer**: Yitong (SYSU Physics)
 
 This leaderboard provides a transparent, empirical performance comparison across **Classical Finite Difference (FDM)**, **Physics-Informed Neural Networks (PINN)**, and **Fourier Neural Operators (FNO)** under identical physical initial-boundary value conditions.
@@ -48,31 +48,31 @@ This leaderboard provides a transparent, empirical performance comparison across
 
 ## 3. Daily AI4Science & SciML Research Radar (arXiv Pulse)
 
-Automated surveillance of newly published preprints covering Neural Operators, PINN improvements, and high-performance PDE solvers as of **2026-12-30 04:16 UTC**:
+Automated surveillance of newly published preprints covering Neural Operators, PINN improvements, and high-performance PDE solvers as of **2026-12-31 04:26 UTC**:
 
-### 1. [Wireless AI for Science: Toward a New Paradigm for Wireless Research](http://arxiv.org/abs/2612.46209v1)
+### 1. [BLEND-PINN: Bi-network Learning of Equation-wise Residual Weights for Hyperbolic Conservation and Balance Laws](http://arxiv.org/abs/2612.47922v1)
+- **Authors**: Anju Bedwal, Naga Raju Gande, Alexander Heinlein (2026-12-30)
+- **Abstract Takeaway**: Physics-informed neural networks (PINNs) represent the solution by a smooth function and penalize the strong-form residual pointwise, whereas solutions of hyperbolic conservation and balance laws may ...
+
+### 2. [AI4Plasma IV: Surrogate-Assisted Multiobjective Optimization of Capacitively Coupled Plasma Processing](http://arxiv.org/abs/2612.47605v1)
+- **Authors**: Hao Yang, Zhenyu Zou, Yufeng Wei (2026-12-30)
+- **Abstract Takeaway**: In semiconductor manufacturing, the demand for high and spatially uniform etch rates across the wafer motivates efforts to maximize the mean ion flux while minimizing its radial nonuniformity. This re...
+
+### 3. [Wireless AI for Science: Toward a New Paradigm for Wireless Research](http://arxiv.org/abs/2612.46209v1)
 - **Authors**: Jie Xu, Zixiang Ren, Yuan Guo et al. (2026-12-29)
 - **Abstract Takeaway**: Artificial intelligence (AI) for science (AI4Science) has recently achieved great success in mathematics, physics, chemistry, biology, and materials science, in which large language model (LLM) agents...
 
-### 2. [Operator Approximation Methods for Nonlinear Filtering](http://arxiv.org/abs/2612.46039v1)
+### 4. [Operator Approximation Methods for Nonlinear Filtering](http://arxiv.org/abs/2612.46039v1)
 - **Authors**: Xiaopei Jiao (2026-12-29)
 - **Abstract Takeaway**: Nonlinear filtering plays a fundamental role in state estimation of dynamical systems, with applications in aerospace engineering, radar tracking, navigation, and weather prediction. A central computa...
 
-### 3. [Neural approximation of Neumann--Poincaré operators in the operator norm](http://arxiv.org/abs/2612.45983v1)
+### 5. [Neural approximation of Neumann--Poincaré operators in the operator norm](http://arxiv.org/abs/2612.45983v1)
 - **Authors**: Doosung Choi, Dohyeong Han, Mikyoung Lim (2026-12-29)
 - **Abstract Takeaway**: We investigate the approximation of Neumann--Poincaré (NP) operators by neural networks in the operator norm, uniformly over a class of planar shapes. Since the NP operators of different shapes act on...
 
-### 4. [Localizable primal and ultraweak RVPINNs for diffusion-advection-reaction equations](http://arxiv.org/abs/2612.45813v1)
+### 6. [Localizable primal and ultraweak RVPINNs for diffusion-advection-reaction equations](http://arxiv.org/abs/2612.45813v1)
 - **Authors**: Francisca Álvarez, Paulina Sepúlveda, Sebastián Jara et al. (2026-12-29)
 - **Abstract Takeaway**: We develop primal and ultraweak robust variational physics-informed neural network formulations for stationary diffusion-advection-reaction equations. A single network approximates the scalar field an...
-
-### 5. [A two-level graph-kernel Fourier neural operator for multiscale operator learning](http://arxiv.org/abs/2612.45564v1)
-- **Authors**: Yeyu Zhang, Changhong Mou (2026-12-28)
-- **Abstract Takeaway**: The Fourier neural operator learns solution operators of partial differential equations with a global convolution that keeps only the lowest Fourier modes and is the same at every point. Both properti...
-
-### 6. [Self-Supervised Learning for Mapping of Space-charge Distortions in Liquid Argon Time Projection Chambers](http://arxiv.org/abs/2612.45466v1)
-- **Authors**: Jack Cleeve, Seokju Chung, Svanik Tandon et al. (2026-12-28)
-- **Abstract Takeaway**: Space-charge effects in liquid argon time projection chambers (LArTPCs) distort the electric field that drifts ionization electrons to the anode. This affects ionization charge recombination and shift...
 
 ---
 
