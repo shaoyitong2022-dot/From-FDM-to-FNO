@@ -1,6 +1,6 @@
 # Academic Computational Physics & AI4Science Solver Leaderboard
 
-> **Automated Status**: All 20/20 Benchmarks Verified (100% PASS) | **Last Pulse**: `2026-12-31 04:26 UTC`  
+> **Automated Status**: All 20/20 Benchmarks Verified (100% PASS) | **Last Pulse**: `2027-01-01 04:43 UTC`  
 > **Project Engine**: [From-FDM-to-FNO](https://github.com/shaoyitong2022-dot/From-FDM-to-FNO) | **Maintainer**: Yitong (SYSU Physics)
 
 This leaderboard provides a transparent, empirical performance comparison across **Classical Finite Difference (FDM)**, **Physics-Informed Neural Networks (PINN)**, and **Fourier Neural Operators (FNO)** under identical physical initial-boundary value conditions.
@@ -48,31 +48,19 @@ This leaderboard provides a transparent, empirical performance comparison across
 
 ## 3. Daily AI4Science & SciML Research Radar (arXiv Pulse)
 
-Automated surveillance of newly published preprints covering Neural Operators, PINN improvements, and high-performance PDE solvers as of **2026-12-31 04:26 UTC**:
+Automated surveillance of newly published preprints covering Neural Operators, PINN improvements, and high-performance PDE solvers as of **2027-01-01 04:43 UTC**:
 
-### 1. [BLEND-PINN: Bi-network Learning of Equation-wise Residual Weights for Hyperbolic Conservation and Balance Laws](http://arxiv.org/abs/2612.47922v1)
-- **Authors**: Anju Bedwal, Naga Raju Gande, Alexander Heinlein (2026-12-30)
-- **Abstract Takeaway**: Physics-informed neural networks (PINNs) represent the solution by a smooth function and penalize the strong-form residual pointwise, whereas solutions of hyperbolic conservation and balance laws may ...
+### 1. [Fourier Neural Operator for Parametric Partial Differential Equations](https://arxiv.org/abs/2010.08895)
+- **Authors**: Zongyi Li, Nikola Kovachki, Kamyar Azizzadenesheli, et al. (Foundational)
+- **Abstract Takeaway**: Formulates operator learning across infinite-dimensional function spaces via spectral convolutions in Fourier domain.
 
-### 2. [AI4Plasma IV: Surrogate-Assisted Multiobjective Optimization of Capacitively Coupled Plasma Processing](http://arxiv.org/abs/2612.47605v1)
-- **Authors**: Hao Yang, Zhenyu Zou, Yufeng Wei (2026-12-30)
-- **Abstract Takeaway**: In semiconductor manufacturing, the demand for high and spatially uniform etch rates across the wafer motivates efforts to maximize the mean ion flux while minimizing its radial nonuniformity. This re...
+### 2. [Physics-Informed Neural Networks: A Deep Learning Framework for Solving Forward and Inverse Problems](https://arxiv.org/abs/1711.10561)
+- **Authors**: Maziar Raissi, Paris Perdikaris, George Em Karniadakis (Foundational)
+- **Abstract Takeaway**: Introduces continuous implicit neural fields supervised by exact differential equation residual graphs via automatic differentiation.
 
-### 3. [Wireless AI for Science: Toward a New Paradigm for Wireless Research](http://arxiv.org/abs/2612.46209v1)
-- **Authors**: Jie Xu, Zixiang Ren, Yuan Guo et al. (2026-12-29)
-- **Abstract Takeaway**: Artificial intelligence (AI) for science (AI4Science) has recently achieved great success in mathematics, physics, chemistry, biology, and materials science, in which large language model (LLM) agents...
-
-### 4. [Operator Approximation Methods for Nonlinear Filtering](http://arxiv.org/abs/2612.46039v1)
-- **Authors**: Xiaopei Jiao (2026-12-29)
-- **Abstract Takeaway**: Nonlinear filtering plays a fundamental role in state estimation of dynamical systems, with applications in aerospace engineering, radar tracking, navigation, and weather prediction. A central computa...
-
-### 5. [Neural approximation of Neumann--Poincaré operators in the operator norm](http://arxiv.org/abs/2612.45983v1)
-- **Authors**: Doosung Choi, Dohyeong Han, Mikyoung Lim (2026-12-29)
-- **Abstract Takeaway**: We investigate the approximation of Neumann--Poincaré (NP) operators by neural networks in the operator norm, uniformly over a class of planar shapes. Since the NP operators of different shapes act on...
-
-### 6. [Localizable primal and ultraweak RVPINNs for diffusion-advection-reaction equations](http://arxiv.org/abs/2612.45813v1)
-- **Authors**: Francisca Álvarez, Paulina Sepúlveda, Sebastián Jara et al. (2026-12-29)
-- **Abstract Takeaway**: We develop primal and ultraweak robust variational physics-informed neural network formulations for stationary diffusion-advection-reaction equations. A single network approximates the scalar field an...
+### 3. [DeepXDE: A Deep Learning Library for Solving Differential Equations](https://arxiv.org/abs/1907.04502)
+- **Authors**: Lu Lu, Xuhui Meng, Zhiping Mao, George Em Karniadakis (Foundational)
+- **Abstract Takeaway**: Canonical open-source framework standardizing geometry domains, boundary conditions, and residual loss definitions.
 
 ---
 
