@@ -1,6 +1,6 @@
 # Academic Computational Physics & AI4Science Solver Leaderboard
 
-> **Automated Status**: All 20/20 Benchmarks Verified (100% PASS) | **Last Pulse**: `2027-01-01 04:43 UTC`  
+> **Automated Status**: All 20/20 Benchmarks Verified (100% PASS) | **Last Pulse**: `2027-01-02 04:10 UTC`  
 > **Project Engine**: [From-FDM-to-FNO](https://github.com/shaoyitong2022-dot/From-FDM-to-FNO) | **Maintainer**: Yitong (SYSU Physics)
 
 This leaderboard provides a transparent, empirical performance comparison across **Classical Finite Difference (FDM)**, **Physics-Informed Neural Networks (PINN)**, and **Fourier Neural Operators (FNO)** under identical physical initial-boundary value conditions.
@@ -48,19 +48,31 @@ This leaderboard provides a transparent, empirical performance comparison across
 
 ## 3. Daily AI4Science & SciML Research Radar (arXiv Pulse)
 
-Automated surveillance of newly published preprints covering Neural Operators, PINN improvements, and high-performance PDE solvers as of **2027-01-01 04:43 UTC**:
+Automated surveillance of newly published preprints covering Neural Operators, PINN improvements, and high-performance PDE solvers as of **2027-01-02 04:10 UTC**:
 
-### 1. [Fourier Neural Operator for Parametric Partial Differential Equations](https://arxiv.org/abs/2010.08895)
-- **Authors**: Zongyi Li, Nikola Kovachki, Kamyar Azizzadenesheli, et al. (Foundational)
-- **Abstract Takeaway**: Formulates operator learning across infinite-dimensional function spaces via spectral convolutions in Fourier domain.
+### 1. [HiQ-CEEN: High-order causality-enforced evolutional networks with quasi-Newton optimization for long-time integration of PDEs](http://arxiv.org/abs/2612.49831v1)
+- **Authors**: Heechang Kim, Seojun Myeong, Jae Hyuk Lim et al. (2026-12-31)
+- **Abstract Takeaway**: Causality-enforced evolutional networks (CEENs) improve physics-informed learning of time-dependent partial differential equations (PDEs) by enforcing temporal causality through sequential minimizatio...
 
-### 2. [Physics-Informed Neural Networks: A Deep Learning Framework for Solving Forward and Inverse Problems](https://arxiv.org/abs/1711.10561)
-- **Authors**: Maziar Raissi, Paris Perdikaris, George Em Karniadakis (Foundational)
-- **Abstract Takeaway**: Introduces continuous implicit neural fields supervised by exact differential equation residual graphs via automatic differentiation.
+### 2. [A Fourier-Based PINN-FNO Composite Solver for Fractional Advection-Diffusion: Toward Multi-Dimensional Problems](http://arxiv.org/abs/2612.49699v1)
+- **Authors**: Tian Gong, Pengbo Xu, Lijing Zhao et al. (2026-12-31)
+- **Abstract Takeaway**: High-dimensional fractional advection--diffusion problems are challenging because the fractional Laplacian introduces costly nonlocal interactions in physical space. We propose a Fourier-based PINN--F...
 
-### 3. [DeepXDE: A Deep Learning Library for Solving Differential Equations](https://arxiv.org/abs/1907.04502)
-- **Authors**: Lu Lu, Xuhui Meng, Zhiping Mao, George Em Karniadakis (Foundational)
-- **Abstract Takeaway**: Canonical open-source framework standardizing geometry domains, boundary conditions, and residual loss definitions.
+### 3. [Physics-Informed Neural Network for Temperature Estimation of Liquid Cooled Multi-Chip Packages](http://arxiv.org/abs/2612.49637v1)
+- **Authors**: Hefei Xu, Zheng Liu (2026-12-31)
+- **Abstract Takeaway**: The cost of high-fidelity computational fluid dynamics (CFD) simulations motivates temperature estimation with few training geometries. This study develops a quick temperature estimation method using ...
+
+### 4. [BLEND-PINN: Bi-network Learning of Equation-wise Residual Weights for Hyperbolic Conservation and Balance Laws](http://arxiv.org/abs/2612.47922v1)
+- **Authors**: Anju Bedwal, Naga Raju Gande, Alexander Heinlein (2026-12-30)
+- **Abstract Takeaway**: Physics-informed neural networks (PINNs) represent the solution by a smooth function and penalize the strong-form residual pointwise, whereas solutions of hyperbolic conservation and balance laws may ...
+
+### 5. [AI4Plasma IV: Surrogate-Assisted Multiobjective Optimization of Capacitively Coupled Plasma Processing](http://arxiv.org/abs/2612.47605v1)
+- **Authors**: Hao Yang, Zhenyu Zou, Yufeng Wei (2026-12-30)
+- **Abstract Takeaway**: In semiconductor manufacturing, the demand for high and spatially uniform etch rates across the wafer motivates efforts to maximize the mean ion flux while minimizing its radial nonuniformity. This re...
+
+### 6. [Wireless AI for Science: Toward a New Paradigm for Wireless Research](http://arxiv.org/abs/2612.46209v1)
+- **Authors**: Jie Xu, Zixiang Ren, Yuan Guo et al. (2026-12-29)
+- **Abstract Takeaway**: Artificial intelligence (AI) for science (AI4Science) has recently achieved great success in mathematics, physics, chemistry, biology, and materials science, in which large language model (LLM) agents...
 
 ---
 
